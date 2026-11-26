@@ -37,7 +37,7 @@ public class GameStartup : MonoBehaviour
     [Header("SDK Connection Settings")]
     [SerializeField] private IVXGatewayTarget gatewayPreset = IVXGatewayTarget.RemoteStaging;
     [SerializeField] private string host = "sdk.intelli-verse-x.ai";
-    [SerializeField] private int port = 3000;
+    [SerializeField] private int port = 4000;
     [SerializeField] private string apiKey = "pk_dev_test123";
 
     [Header("Optional uGUI Input Fields")]
@@ -972,7 +972,7 @@ public class GameStartup : MonoBehaviour
         {
             case IVXGatewayTarget.RemoteStaging:
                 host = "sdk.intelli-verse-x.ai";
-                port = 3000;
+                port = 4000;
                 break;
             case IVXGatewayTarget.LocalhostUSB:
                 host = "localhost";

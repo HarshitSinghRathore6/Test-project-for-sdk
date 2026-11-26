@@ -542,7 +542,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameStartup
   gatewayPreset: 1
   host: localhost
-  port: 3000
+  port: 4000
   apiKey: pk_dev_test123
   inputName: {fileID: 0}
   inputEmail: {fileID: 0}
